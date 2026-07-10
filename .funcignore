@@ -1,0 +1,12 @@
+.git*
+.venv/
+local.settings.json
+_blobstorage_/
+_queuestorage_/
+__azurite_db_*.json
+__pycache__/
+*.pyc
+test.png
+test.jpg
+test-image.png
+test-image.jpg
